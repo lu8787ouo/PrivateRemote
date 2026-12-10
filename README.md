@@ -9,10 +9,12 @@
 
 ## 從原始碼建置
 
-完整原始碼在每一版 Release 的 `PrivateRemote-<版本>-Source.zip`，建置方式見其中的 `README.md`、`host/README.md` 與 `native/SOURCE-README.md`。
+需要 Windows x64 與 CPython 3.12。
 
-## 回報問題
-
-請在這個 repo 開 Issue。不要附上帳號密碼、服務網址的管理資訊或未遮蔽的診斷檔。
+- **主程式**：建立 `.venv`，安裝 `requirements-lock.txt`，執行 `scripts/build.ps1`。
+- **被控核心**：見 `host/README.md`（修改後的 Sunshine，固定上游版本與依賴）。
+- **整合播放器**：見 `native/SOURCE-README.md`（修改後的 Moonlight，固定上游版本與依賴）。
+- **測試**：`scripts/test.py`。
+- **打包**：見 [docs/RELEASING.md](docs/RELEASING.md)。
 
 Sunshine、Moonlight、Cloudflare 等名稱屬於各自的權利人；PrivateRemote 與它們沒有隸屬關係。
